@@ -1,0 +1,132 @@
+ALON GOREN
+
+Email: alongbn@gmail.com
+Phone: +972527488595
+Nationality: Israeli
+LinkedIn: www.linkedin.com/in/alon-goren-431662222
+Location: Tel Aviv, Israel
+Portfolio: [Your Portfolio Link]
+
+=================================================================
+SUMMARY
+=================================================================
+
+Second-year B.Sc. Information Systems student with hands-on experience in AI agents and automation, technical operations management, and process improvement. Strong foundation in programming (Java, C++, Python), databases and Excel, and experience leading teams in multicultural environments. Skilled at analytical problem-solving and disciplined execution under pressure. Open to student and junior roles across AI, data, and technical/operations teams.
+
+=================================================================
+EDUCATION
+=================================================================
+
+B.Sc Information Systems
+Tel Aviv Academic College
+2024 - Present
+
+=================================================================
+TECHNICAL SKILLS
+=================================================================
+
+Agentic AI & Automation:
+- CrewAI
+- OpenAI Agents SDK
+- MCP
+- Frameless workflows
+- N8N
+
+Generative AI & LLMs:
+- LLM APIs
+- Prompt engineering
+- Building GenAI apps
+- HuggingFace Spaces
+- RAG prototypes
+
+Programming:
+- C++
+- Java
+- Python
+- Object-oriented
+
+Data & Tools:
+- Excel
+- Data Analysis
+- Data Structures
+- Jira
+
+=================================================================
+PROJECTS
+=================================================================
+
+AI Auto Stock Trader
+GitHub Repo | UI
+Multi-Agent Stock Trading Desk (OpenAI Agents SDK, MCP, LLM APIs)
+- Built a multi-agent team of virtual stock traders that analyzes financial news and market data and generates autonomous stock trade signals.
+- Designed the agent roles (news analyst, strategist, risk manager, executor), MCP tools for news/market APIs, and the decision logic for buy/sell recommendations.
+
+FinSight AI
+GitHub Repo | UI
+Financial Analysis Agent (Python, CrewAI, OpenAI API)
+- Built an AI-powered financial intelligence system for restaurants, driven by a coordinated multi-agent crew that functions like a virtual CFO team. The system ingests raw Excel data and automatically produces executive-grade insights — KPI dashboards, trend analysis, bottlenecks, and a fully structured 6-month strategic action plan.
+
+Employment Copilot
+GitHub Repo | UI
+Job Search & CV Assistant (CrewAI, MCP, OpenAI Agents SDK)
+- Built an AI assistant that tailors CVs to job descriptions and suggests application strategies.
+- Defined agents (researcher, updater, assessor), created YAML configurations, and integrated with web tools.
+
+Deep Research
+GitHub Repo | UI
+AI Research Assistant (Python, Gradio, HuggingFace Spaces)
+- Developed a web app that runs structured web research and produces summarized reports in a fixed template.
+
+=================================================================
+SOFT SKILLS
+=================================================================
+
+- Analytical problem-solving
+- Time management & ownership
+- People-oriented, team collaboration
+
+=================================================================
+EXPERIENCE
+=================================================================
+
+Agricultural Information Systems Operator & Team Coordinator
+Blue Hills Farming LTD.
+Kallbari, Western Australia
+Nov 2022 - Jan 2024
+
+- Operated and monitored tractor-based information systems for large-scale agricultural production.
+- Acted as a liaison between Israeli workers and local Australian employers, ensuring clear communication and operational efficiency.
+- Coordinated daily schedules, resource allocation, and task assignments across multilingual teams.
+- Trained new employees on the use of operation systems.
+
+Production Operations & Technical Shift Manager
+Zappa Live Park, Rishon LeZion, Israel
+Tel Aviv, Israel
+Jun 2020 - Oct 2022
+
+- Managed daily technical operations for live events hosting 8,000 - 15,000 attendees.
+- Led and trained a team of 8+ technical operators, ensuring smooth event execution under tight deadlines.
+- Coordinated with production, marketing, police, fire fighters, and vendor teams to optimize workflows.
+- Developed event safety checklists that reduced errors and improved compliance with police and fire fighters inspections, increasing team efficiency.
+
+Sergeant – Paratroopers Brigade
+Military Service
+Tel Aviv, Israel
+Jun 2020 - Oct 2022
+
+=================================================================
+CERTIFICATIONS
+=================================================================
+
+- Agentic AI Engineering – Udemy, 2025
+- Financial Analyst – Udemy, 2025
+- Google Analytics – Google, 2024
+- Prompt Engineering – Udemy, 2025
+
+=================================================================
+LANGUAGES
+=================================================================
+
+English: Native
+Hebrew: Native
+Spanish: Advanced
